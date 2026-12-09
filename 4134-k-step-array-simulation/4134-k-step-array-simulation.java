@@ -1,6 +1,5 @@
 class Solution {
     public int[] simulateArray(int[] nums, int k) {
-        
         while(k-->0){
             int[] upd=nums.clone();
             for(int i=0;i<nums.length;i++){
