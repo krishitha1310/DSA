@@ -1,15 +1,10 @@
-import java.util.*;
 class Solution {
     public int maxSubArray(int[] nums) {
-        int sum=nums[0],msum=nums[0];
+        int cur=nums[0],max=nums[0];
         for(int i=1;i<nums.length;i++){
-            if(sum>=0){
-                sum+=nums[i];
-            }
-            else
-                sum=nums[i];
-            msum=Math.max(msum,sum);
+            cur=Math.max(nums[i],nums[i]+cur);
+            max=Math.max(cur,max);
         }
-        return msum;
+        return max;
     }
 }
